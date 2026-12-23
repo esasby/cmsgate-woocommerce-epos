@@ -96,8 +96,6 @@
 https://ваш-домен/?wc-api=gateway_epos
 ```
 
----
-
 ### Тестовый режим (Sandbox)
 
 * Используйте данные для подключения к тестовой системе, полученные при регистрации в EPOS.
@@ -111,8 +109,6 @@ https://ваш-домен/?wc-api=gateway_epos
 
 `<wordpress home>/wp-content/plugins/woo-epos-gateway/vendor/esas/cmsgate-core/logs/cmsgate.log`
 
----
-
-### Поддержка
+## Поддержка
 
 По вопросам подключения и работы сервиса обращайтесь в службу технической поддержки [E-POS](https://hutkigrosh.by/epos/how-to-connect) или на почту [support@epos.by](mailto:support@epos.by).

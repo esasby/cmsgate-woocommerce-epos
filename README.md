@@ -6,7 +6,7 @@
 
 ## Скачать
 
-- [epos-gateway-for-woocommerce.zip](https://bitbucket.org/esasby/cmsgate-woocommerce-epos/src/master/epos-gateway-for-woocommerce.zip)
+- [epos-gateway-for-woocommerce.zip](https://github.com/esasby/cmsgate-woocommerce-epos/blob/master/epos-gateway-for-woocommerce.zip)
 
 ## Требования
 
@@ -14,6 +14,7 @@
   7.2 и WooCommerce 11, совместимость с предыдущими версиями)
 - PHP 5.6 и выше, расширение [cURL](https://www.php.net/manual/ru/book.curl.php) рекомендовано 8.4
 
+---
 ## Установка
 
 ### Вручную (из zip-архива)
@@ -40,7 +41,7 @@
 
 ### Шаг 1. Подключите магазин
 
-**Параметры подключения:**
+**Параметры подключения (необходимо обратиться к менеджерам для получения рабочих или тестовых параметров) :**
 
 * **EPOS процессинг**: выбор организации, выполняющей интеграцию с EPOS. Рекомендуется "Электронные системы и сервисы".
 * **Идентификатор клиента**: Ваш персональный логин для работы с сервисом EPOS.
@@ -89,16 +90,18 @@
 
 Для автоматического обновления статуса заказа (после оплаты клиентом выставленного в ЕРИП счёта) необходимо сообщить в
 службу технической поддержки сервиса EPOS адрес обработчика, указав Ваш домен (если WordPress установлен в подкаталоге,
-укажите путь к нему):
+укажите путь к нему) ссылка будет передавать дополнительные POST параметры:
 
 ```
-https://ваш-домен/?wc-api=gateway_epos (POST запросы)
+https://ваш-домен/?wc-api=gateway_epos
 ```
+
+---
 
 ### Тестовый режим (Sandbox)
 
-1. Включите в настройках модуля режим Sandbox.
-1. Счета будут выставляться в тестовую систему EPOS.
+* Используйте данные для подключения к тестовой системе, полученные при регистрации в EPOS.
+* Включите в настройках модуля режим "Песочницы" (Sandbox) и настройте согласно инструкции выше.
 
 ---
 
@@ -108,57 +111,9 @@ https://ваш-домен/?wc-api=gateway_epos (POST запросы)
 
 `<wordpress home>/wp-content/plugins/woo-epos-gateway/vendor/esas/cmsgate-core/logs/cmsgate.log`
 
-## История версий
+---
 
-- **1.1.1**
-  * Bug fix: enable/disable checkbox in module settings
-- **1.10.0**
-  * Bug fix: callbacks
-- **1.10.1**
-  * Wordpress Plugin Directory initial release
-- **1.10.2**
-  * Epos URL (ESAS/UPS) fix
-- **1.10.3**
-  * Bug fix: callback not working
-- **1.11.0**
-  * New feature: RRB Bank EPOS processing
-- **1.12.0**
-  * Bug fix: iii auth problems
-- **1.13.0**
-  * Bug fix: total amount calculation for more then 1 quantity
-- **1.13.1**
-  * Critical fix: missed files
-- **1.13.2**
-  * Bug fix: fullName and fullAddress correction
-- **1.13.3**
-  * Bug fix: fullName split
-- **1.13.4**
-  * Wordpress 5.8 compatibility
-- **1.14.0**
-  * QR-code with white background. Latest core update
-- **2.0.0**
-  * Update to latest core version
-  * Wordpress 6.2 compatibility
-  * HRO support
-- **2.0.2**
-  * Package import fix
-- **2.0.3**
-  * warnings fix
-- **2.0.4**
-  * warnings fix
-- **2.0.5**
-  * Wordpress 6.5.2 compatibility
-  * Woocommerce 8.8.2 compatibility
-- **2.1.1**
-  * WebPay to PayRaschetBy conversion
-  * Use Blocks
-  * Woocommerce 10 compatibility
-- **2.1.2**
-  * Bug fix: callback status was applied to the latest order instead of the paid one; order is now searched by invoice
-    extId, then by order number
-  * HPOS-safe order lookup (wc_get_orders), no silent fallback to the customer's last order; manually created EPOS
-    invoices change no order status (error logged)
-- **2.1.3**
-  * Wordpress 7.2 compatibility
-  * Woocommerce 11.2 compatibility
-  * PHP 8.4 compatibility
+### Поддержка
+
+По вопросам подключения и работы сервиса обращайтесь в службу технической
+поддержки [E-POS](https://hutkigrosh.by/epos/how-to-connect) или на почту [support@epos.by](mailto:support@epos.by).

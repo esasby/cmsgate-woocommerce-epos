@@ -100,6 +100,12 @@ https://ваш-домен/?wc-api=gateway_epos
 * Используйте данные для подключения к тестовой системе, полученные при регистрации в EPOS.
 * Включите в настройках модуля режим "Песочницы" (Sandbox) и настройте согласно инструкции выше.
 
+## Логи
+
+Логи модуля доступны по пути:
+
+`<wordpress home>/wp-content/plugins/woo-epos-gateway/vendor/esas/cmsgate-core/logs/cmsgate.log`
+
 ### Поддержка
 
 По вопросам подключения и работы сервиса обращайтесь в службу технической поддержки [E-POS](https://hutkigrosh.by/epos/how-to-connect) или на почту [support@epos.by](mailto:support@epos.by).
